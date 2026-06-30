@@ -1,0 +1,2884 @@
+/* *********************     Side menu     ******************** */
+
+
+
+
+
+.div-side-menu-parent {
+    width: 878.141px;
+    height: 100vh;
+    border: 0px solid;
+
+    position: fixed;
+    z-index: 9999;
+
+    display: flex;
+    justify-content: flex-start;
+
+    transform: translate3d(-107%, 0, 0);
+
+    transition: 0.3s ease-in;
+}
+
+
+
+.side-menu-open {
+    transform: translate3d(0, 0, 0);
+
+    transition: 0.4s 0.2s ease-out;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.div-side-menu-nav {
+    width: 50%;
+    height: 100vh;
+    background: white;
+
+    padding: 87px 0px 0px 0px;
+}
+
+
+
+
+
+
+.ul-side-menu-nav {
+    display: flex;
+    flex-direction: column;
+    row-gap: 13.5px;
+}
+
+
+.li-side-menu-nav {
+    width: 90%;
+    height: 56px;
+
+    font-size: 23px;
+    font-family: "Porsche Next";
+    color: black;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: relative;
+    z-index: 1;
+
+    padding: 0px 20px 0px 12px;
+
+    cursor: pointer;
+
+    user-select: none;        
+    -webkit-user-select: none;
+}
+.li-side-menu-nav::before {
+    content: "";
+
+    inset: 0;
+
+    border-radius: 8px;
+
+    background-color: transparent;
+
+    position: absolute;
+    z-index: -1;
+
+    transition: background-color 0.2s ease-out;
+}
+.li-side-menu-nav:hover::before {
+    background-color: #dddddd;
+}
+
+.li-side-menu-nav.active-nav::before,
+.li-side-menu-nav.active-nav:hover::before {
+    background-color: #f1f1f1;
+    border-radius: 8px;
+}
+
+
+
+
+.p-side-menu-nav {
+    margin: 0;
+
+    position: relative;
+    z-index: 2;
+}
+
+
+
+.side-menu-nav-right-arrow {
+    width: 10px;
+    height: 13px;
+}
+
+
+
+
+
+
+
+
+
+
+
+.li-account-section {
+    margin-top: 22px;
+    padding: 0px 20px 0px 0px;
+}
+
+
+
+.div-side-menu-nav-account-icon {
+    width: 130px;
+    height: 100%;
+    border: 0px solid;
+    border-radius: 8px;
+
+    display: flex;
+    align-items: center;
+}
+
+
+
+.profile-side-menu {
+    width: 50px;
+    height: 50px;
+    border: 0px solid;
+    border-radius: 8px;
+
+    margin-top: 2px;
+    margin-left: -5px;
+
+    filter: invert(1);
+}
+
+
+
+.p-side-menu-nav-account {
+    font-size: 21px;
+    margin: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.div-sidebar-side-menu {
+    width: 50%;
+    height: 100vh;
+    background: #f1f1f1;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 75px 3px 90px 0px;
+
+    overflow: auto;
+}
+
+
+
+
+
+
+
+
+/* *********************     Models nav     ******************** */
+
+
+.models-article-side-menu {
+    width: 340px;
+    height: 198.266px;
+    border: 0px solid;
+    border-radius: 17px;
+
+    padding: 19px;
+    
+    cursor: pointer;
+
+    transition: background-color 0.3s ease-out;
+
+    flex-shrink: 0;
+}
+.models-article-side-menu:hover {
+    background-color: white;
+}
+
+.models-article-side-menu:hover .img-car-side-menu {
+    transform: translateX(10px);
+}
+
+.models-article-side-menu:hover .div-fueltype-side-menu {
+    background-color: rgb(231, 231, 231);
+}
+
+.big-models-article-side-menu {
+    height: 213.86px;
+}
+
+
+
+
+
+
+
+
+
+
+.div-car-name {
+    width: 100%;
+    height: 28.625px;
+    border: 0px solid;
+
+    display: flex;
+    align-items: center;
+}
+
+
+.p-car-name {
+    font-size: 20.5px;
+    font-family: "Porsche Next";
+    color: rgb(27, 27, 27);
+    margin: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.div-car-img-side-menu {
+    width: 100%;
+    height: 87.891px;
+    border: 0px solid;
+
+    margin-top: 6px;
+}
+.big-div-car-img-side-menu {
+    height: 103px;
+}
+
+
+
+.img-car-side-menu {
+    width: 96.1%;
+    height: 97.1%;
+    border: 0px solid;
+
+    transition: transform 0.25s ease-out;
+}
+
+
+.big-img-car-side-menu {
+    height: 100%;
+}
+
+
+
+
+
+
+
+
+
+
+.div-flex-fueltype-side-menu {
+    width: 100%;
+    height: 29.750px;
+    border: 0px solid;
+
+    display: flex;
+
+    column-gap: 5px;
+
+    transition: 0.25s ease-out;
+}
+
+
+
+
+
+
+
+.div-fueltype-side-menu {
+    width: 73.563px;
+    height: 29.750px;
+    border: 0px solid;
+
+    margin-top: 8px;
+}
+
+.div-fueltype-side-menu {
+    height: 29.750px;
+    border-radius: 29px;
+
+    background-color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.div-gasoline-side-menu {
+    width: 73.563px;
+}
+
+.div-hybrid-side-menu {
+    width: 63.563px;
+}
+
+
+
+.p-fueltype-side-menu {
+    color: rgb(27, 27, 27);
+    font-family: "Porsche Next";
+    font-size: 14.5px;
+    margin: 0;
+}
+
+
+
+
+/* *********************     /////  Models nav  /////     ******************** */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* *********************     Close button     ******************** */
+
+
+
+
+.close-side-menu {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+
+    position: absolute;
+    top: 22px;
+    left: 100%;
+    
+    background-color: rgba(83, 83, 83, 0.7);
+    
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+
+    transition: transform 0.3s 0.1s ease-in;
+}
+
+.div-side-menu-parent.side-menu-open .close-side-menu {
+    transform: translateX(25px); 
+
+    transition: transform 0.5s 0.15s ease-out,
+    background-color 0.2s ease-out;
+}
+.close-side-menu:hover {
+    background-color: rgba(70, 70, 70, 0.45);
+}
+
+
+
+
+
+.close-side-menu-icon {
+    color: rgb(212, 212, 212);
+}
+
+
+
+
+
+/* *********************     /////  Close button  //////     ******************** */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* *********************     Blur Overlay     ******************** */
+
+
+
+
+.blur-overlay-side-menu {  
+    inset: 0;
+
+    position: fixed;
+    z-index: 9998;
+    
+    background-color: rgba(0, 0, 0, 0);
+    backdrop-filter: blur(0px);
+    -webkit-backdrop-filter: blur(0px);
+
+    transition: 0.35s ease-in;
+
+    pointer-events: none;
+
+    opacity: 0;
+
+    will-change: opacity, backdrop-filter;
+}
+
+.active-blur-overlay {
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+
+    opacity: 1;
+
+    pointer-events: auto;
+
+    transition: backdrop-filter 0.6s 0.2s ease-out;
+}
+
+
+
+/* *********************     /////  Blur Overlay  /////     ******************** */
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* *********************     /////  Side menu  /////     ******************** */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* *********************     Header     ******************** */
+
+
+
+
+.header {
+    width: 100%;
+    height: 100vh;
+    border: 0px solid;
+
+    background-image: url("Header-nkar.webp");
+    background-size: cover;
+    background-position: center;
+
+    position: relative;
+
+    cursor: pointer;
+}
+
+
+
+.header-video{
+    width:100%;
+    height:100%;
+    border: 0px solid;
+
+    object-fit: cover;
+
+    position:absolute;
+    z-index: 1;
+
+    opacity: 0;
+    transition: 1s ease;
+}
+
+
+
+
+.GradientToBottom {
+    width: 100%;
+    height: 120px;
+
+    position: absolute;
+
+    background: linear-gradient(
+        to bottom,
+        rgba(0,0,0,0.9),
+        rgba(0,0,0,0.7),
+        transparent
+    );
+
+    z-index: 2;
+}
+
+
+
+
+.GradientToTop {
+    width: 100%;
+    height: 160px;
+
+    position: absolute;
+    bottom: 0;
+
+    background: linear-gradient(
+        to top,
+        rgba(0,0,0,0.9),
+        rgba(0,0,0,0.62),
+        transparent
+    );
+
+    z-index: 2;
+}
+
+
+
+
+/* ********************     Navbar     ******************** */
+
+.nav-flex {  
+    width: 100%;
+    height: 80px;
+    border: 0px solid;
+    
+    display: flex;
+    justify-content: center;
+}
+
+
+
+
+.nav {
+    width: 92%;
+    height: 40px;
+    border: 0px solid;
+
+    display: flex;
+
+    position: relative;
+    margin-top: 20px;
+}
+
+
+
+
+.HamburgerMenu-parent {
+    width: 81px;
+    height: 40px;
+    border: 0px solid;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: absolute;
+}
+
+
+.HamburgerMenu-child {
+    width: 73px;
+    height: 28px;
+    border: 0px solid;
+    border-radius: 9px;
+
+    transition: 0.2s ease;
+
+    padding: 8px;
+    gap: 6px;
+
+    display: flex;
+    align-items: center;
+
+    cursor: pointer;
+}
+.HamburgerMenu-child:hover {
+    background-color: rgb(54, 54, 54);
+}
+
+
+
+.hamburger {
+    width: 30px;
+    height: 15px;
+
+    user-select: none;
+}
+
+
+
+.p-menu {
+    font-size: 16.5px;
+
+    margin: 0;
+    margin-top: 3px;
+
+    color: white;
+    font-family: "Porsche Next";
+
+    user-select: none;
+}
+
+
+
+
+
+.porsche-text-div {
+    width: 195px;
+    height: 42px;
+    border: 0px solid;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+
+    user-select: none !important;
+    outline: none !important;
+    -webkit-user-drag: none !important;
+}
+
+
+
+.porsche-text-logo {
+    width: 247px;
+    height: 42px;
+    
+    border: 0px solid;
+
+    color: white;
+    cursor: pointer;
+    
+    object-fit: cover;
+}
+.porsche-text-A:focus {
+    outline: none;
+}
+
+
+
+.CountryProfile-parent {
+    width: 81px;
+    height: 40px;
+    border: 0px solid;
+
+    display: flex;
+    align-items: center;
+
+    position: absolute;
+
+    right: 0;
+
+    padding: 8px;
+    gap: 6px;
+}
+
+
+
+.country-div {
+    width: 28px;
+    height: 28px;
+    border: 0px solid;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition: 0.2s ease;
+    cursor: pointer;
+}
+.country-div:hover {
+    background-color: rgb(54, 54, 54);
+}
+
+
+.country {
+    width: 20px;
+    height: 20px;
+
+    user-select: none;
+}
+
+
+
+
+
+.profile-div {
+    width: 28px;
+    height: 28px;
+    border: 0px solid;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+
+    transition: 0.2s ease;
+    cursor: pointer;
+}
+.profile-div:hover {
+    background-color: rgb(54, 54, 54);
+}
+
+
+
+.profile {
+    width: 43px;
+    height: 43px;
+    border: 0px solid;
+    margin-top: -6px;
+
+    user-select: none;
+}
+
+
+/* ********************    /////  Navbar  /////    ******************** */
+
+
+
+
+
+
+
+
+/* ********************    Header texts,buttons    ******************** */
+
+
+.h1-header {
+    position:absolute;
+
+    z-index: 2;
+
+    font-size: 93.8px;
+    font-family:"Porsche Next";
+    color: white;
+    opacity: 0;
+    letter-spacing: 1px;
+    line-height: 110px;
+    transition: all 0.8s ease-out;
+
+    top: 32%;
+    left: 9.8%;
+    transform: translateY(40px);
+
+    user-select: none;
+}
+
+
+
+
+
+.discover-btn {
+    width: 145.14px;
+    height: 56px;
+    border: 0px solid;
+    border-radius: 10px;
+
+    background-color: rgba(121, 121, 121, 0.7);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position:absolute;
+    z-index: 2;
+
+
+    font-family:"Porsche Next";
+    font-size: 17px;
+    font-weight: 400;
+    color: white;
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease,
+        background-color 0.3s ease-out;
+    opacity: 0;
+
+    top: 74%;
+    left: 9.7%;
+    transform: translateY(30px);
+
+    user-select: none;
+}
+.discover-btn:hover {
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(
+        to top,
+        rgba(114, 113, 113, 0.4),
+        rgba(114,113,113,0.3),
+        transparent
+    );
+}
+.discover-btn:focus {
+    outline: none;
+    text-decoration: none;
+    color: white;
+}
+
+
+
+
+
+
+
+
+.stopvideo-div {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background-color: rgba(156, 156, 159,.302);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: absolute;
+    z-index: 2;
+
+    color: white;
+    transition: opacity 1s ease,
+    background-color 0.25s ease;
+    opacity: 0;
+
+    bottom: 29px;
+    right: 52px;    
+}
+.stopvideo-div:hover {
+    background-color: rgba(70, 70, 70, 0.4);
+}
+
+
+.stopvideo-png {
+    width: 28px;
+    height: 19px;
+
+    user-select: none;
+}
+
+
+.playvideo-png {
+    width: 27px;
+    height: 30px;
+
+    display: none;
+
+    user-select: none;
+}
+
+
+
+
+/* *********************     /////  Header  /////     ******************** */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* *********************     Hero Section     ******************** */
+
+
+.hero-section1 {
+    width: 100%;
+    height: 498px;
+    border: 0px solid;
+    padding: 80px;
+    box-sizing: border-box;
+}
+
+
+
+
+
+.div-cars-text {
+    width: 100%;
+    border: 0px solid;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+
+
+
+
+
+
+
+
+.div-cars {
+    width: 100%;
+    height: 217px;
+    border: 0px solid;
+
+    display: flex;
+    justify-content: center;
+
+    gap: 30px;
+}
+
+
+
+
+.car-card {
+    width: 289px;
+    height: 217px;
+    border-radius: 23px;
+
+    position: relative;
+    overflow: hidden;
+
+    opacity: 0;
+
+    cursor: pointer;
+
+    transform: translateY(20px);
+    transition: opacity 0.4s ease-out, transform 0.9s ease-out;
+}
+.car-card::before {
+    content: "";
+
+    position: absolute;
+    z-index: -1;
+
+    inset: 0;
+
+    background-size: cover;
+    background-position: center;
+    
+    transition: transform 0.4s ease;
+}
+.card1::before {
+    background-image: url(car-card1.webp);
+}
+
+.card2::before {
+    background-image: url(car-card2.webp);
+}
+
+.card3::before {
+    background-image: url(car-card3.webp);
+}
+.car-card:hover::before {
+    transform: scale(1.05);
+}
+
+
+.car-card::after {
+    content: "";
+
+    height: 120px;
+    
+    inset: 0;
+    top: auto;
+
+    background: linear-gradient(
+        to top,
+        rgba(0,0,0,0.9),
+        rgba(0,0,0,0.6),
+        transparent
+    );
+
+    position: absolute;
+    z-index: 2;
+} 
+
+
+
+
+
+
+
+
+
+.p-car-card {
+    position: absolute;
+    z-index: 3;
+
+    bottom: 22px;
+    left: 30px;
+
+
+    font-size: 21px;
+    font-weight: 300;
+    font-family: "Porsche Next";
+    color: white;
+}
+
+
+
+.div-arrow-car-card {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: rgba(156, 156, 159,0.302);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: absolute;
+    z-index: 3;
+
+    color: white;
+    transition: 0.25s ease;
+
+    bottom: 30px;
+    right: 30px;
+}
+.div-arrow-car-card:hover {
+    background-color: rgb(49, 49, 49);
+}
+
+
+.arrow-right-car-card {
+    width: 18px;
+    height: 18px;
+    font-size: 20px;
+}
+
+
+
+
+
+
+.div-text-hero-section1 {
+    width: 926px;
+    height: 58px;
+    border: 0px solid;
+
+    margin-top: 30px;
+}
+
+
+
+.text-hero-section1 {
+    font-size: 12.5px;
+    line-height: 19.3px;
+    color: rgb(139, 139, 139);
+    font-family: 'Porsche Next';
+    font-weight: 100;
+    opacity: 0;
+
+    transition: opacity 0.9s ease-out;
+}
+
+
+
+
+/* *********************     /////  Hero section1  /////     ******************** */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* *********************     Hero section2     ******************** */
+
+
+
+
+
+.journey-section {
+    width: 100%;
+    height: 2000px;
+    border: 0px solid;
+
+    position: relative;
+}
+
+
+
+
+.div-textjourney {
+    width: 100%;
+    height: 169px;
+    border: 0px solid;
+
+    padding-left: clamp(40px,6.5vw,90px);
+    padding-right: clamp(70px,14vw,97px);
+}
+
+
+
+
+.p-textjourney {
+    font-size:clamp(32px, 6vw, 73.2px);
+    font-family: "Porsche Next";
+    font-weight: 400;
+
+    color: black;
+    opacity: 0;
+
+    transition: transform 1s ease-out,
+    opacity 1s ease;
+    transform: translateY(30px);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.div-main-car {
+    width: 100%;
+    height: 1785px;
+    border: 0px solid;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    row-gap: 29.075px;
+}
+
+
+.row-main-car {
+    display: flex;
+    column-gap: 29.075px;
+    row-gap: 29.075px;
+}
+
+
+
+.main-car {
+    flex:0 0 586px;
+    height: 575px;
+    border: 0px solid;
+    border-radius: 31px;
+
+    display: flex;
+    justify-content: center;
+
+    background-size: cover;
+    background-position: center;
+
+    transition: flex-basis 0.5s ease-out;
+
+    position: relative;
+
+    overflow: hidden;
+
+    cursor: pointer;
+}
+
+
+.main-car.active{
+    flex-basis:647px;
+}
+
+.main-car.inactive{
+    flex-basis:523px;
+}
+
+
+
+
+
+.main-car-1 {    
+    background-image: url("main-car-card-1.webp");
+}
+
+
+.main-car-2 {    
+    background-image: url("main-car-card-2.webp");
+}
+
+
+.main-car-3 {    
+    background-image: url("main-car-card-3.webp");
+}
+
+
+.main-car-4 {    
+    background-image: url("main-car-card-4.webp");
+}
+
+
+.main-car-5 {    
+    background-image: url("main-car-card-5.webp");
+}
+
+
+.main-car-6 {    
+    background-image: url("main-car-card-6.webp");
+}
+
+
+
+
+.main-car-GradientToBottom {
+    width: 100%;
+    height: 100px;
+    border-top-left-radius: 31px;
+    border-top-right-radius: 31px;
+
+    position: absolute;
+
+    background: linear-gradient(
+        to bottom,
+        rgba(0,0,0,0.9),
+        rgba(0,0,0,0.6),
+        transparent
+    );
+
+    z-index: 2;
+}
+
+.main-car-GradientToTop {
+    width: 100%;
+    height: 100px;
+    border-bottom-left-radius: 31px;
+    border-bottom-right-radius: 31px;
+
+    position: absolute;
+    bottom: 0;
+
+    background: linear-gradient(
+        to top,
+        rgba(0,0,0,0.9),
+        rgba(0,0,0,0.6),
+        transparent
+    );
+
+    z-index: 2;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.div-logo-main-car {
+    border: 0px solid;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-size: 100% 100%;
+    background-position: center;
+
+    filter: invert(1);
+
+    top: 25px;
+
+    position: absolute;
+    z-index: 3;
+}
+
+
+.logo-car-1 {
+    width: 94px;
+    height: 36px;
+    background-image: url(https://cdn.ui.porsche.com/porsche-design-system/model-signatures/911.b68f913.svg);
+}
+
+
+.logo-car-2 {
+    width: 80px;
+    height: 30px;
+    background-image: url(https://cdn.ui.porsche.com/porsche-design-system/model-signatures/718.493a9e3.svg);
+}
+
+
+.logo-car-3 {
+    width: 165px;
+    height: 50px;
+    background-image: url(https://cdn.ui.porsche.com/porsche-design-system/model-signatures/taycan.df444c6.svg);
+}
+
+
+.logo-car-4 {
+    width: 260px;
+    height: 36px;
+    background-image: url(https://cdn.ui.porsche.com/porsche-design-system/model-signatures/panamera.6dae809.svg);
+}
+
+
+.logo-car-5 {
+    width: 195px;
+    height: 40px;
+    background-image: url(https://cdn.ui.porsche.com/porsche-design-system/model-signatures/macan.a1844f4.svg);
+}
+
+
+.logo-car-6 {
+    width: 243px;
+    height: 36px;
+    background-image: url(https://cdn.ui.porsche.com/porsche-design-system/model-signatures/cayenne.2556201.svg);
+}
+
+
+
+
+.div-info-main-car-parent {
+    width: 100%;
+    height: 95px;
+    border: 0px solid;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+
+    display: flex;
+
+    position: absolute;
+    z-index: 3;
+
+    bottom: 0;
+
+    padding: 0px 25px 0px 29px;
+}
+
+
+
+
+
+.div-info-fueltype {
+    width: 465.859px;
+    height: 74px;
+    border: 0px solid;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+
+
+.div-info-main-car-child1 {
+    width: 100%;
+    height: 50%;
+    border: 0px solid;
+
+    display: flex;
+    gap: 10px;
+}
+
+
+
+.div-fueltype {
+    height: 29.750px;
+    border-radius: 29px;
+
+    background-color: rgba(83, 82, 82, 0.7);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.div-gasoline {
+    width: 73.563px;
+}
+
+
+.div-unavailable {
+    width: 238.31px;
+}
+
+
+.div-hybrid {
+    width: 63.563px;
+}
+
+
+
+
+
+.p-fueltype {
+    color: rgb(250, 251, 255);
+    font-family: "Porsche Next";
+    font-size: 14.5px;
+    margin: 0;
+}
+
+
+
+
+
+.div-info-main-car-child2 {
+    width: 100%;
+    height: 50%;
+    border: 0px solid;
+
+    display: flex;
+    align-items: center;
+
+    margin-top: 7px;
+}
+
+
+
+.p-info {
+    color: rgb(250, 251, 255);
+    font-family: "Porsche Next";
+    font-size: 16.69px;
+    margin: 0;
+}
+
+
+
+
+
+.div-main-car-arrow-right-parent {
+    width: 135px;
+    height: 74px;
+    border: 0px solid;
+
+    position: relative;
+}
+
+
+.div-main-car-arrow-right-child {
+    width: 35.685px;
+    height: 35.685px;
+    border: 0px solid;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: rgb(36, 35, 35);
+
+    transition: background-color 0.2s ease-out;
+    
+    position: absolute;
+    z-index: 3;
+
+    bottom: 4px;
+    right: 0;
+}
+.div-main-car-arrow-right-child:hover {
+    background-color: rgb(59, 58, 58);
+}
+
+
+
+.main-car-arrow-right-img {
+    width: 18px;
+    height: 18px;
+    font-size: 20px;
+}
+
+
+
+
+
+
+.div-main-car-explore {
+    width: 98.797px;
+    height: 35.685px;
+    border: 0px solid;
+    border-radius: 8px;
+
+    display: none;
+    justify-content: center;
+    align-items: center;
+
+    background-color: rgb(36, 35, 35);
+
+    transition: background-color 0.2s ease-out;
+    
+    position: absolute;
+    z-index: 3;
+
+    bottom: 4px;
+    right: 0;
+}
+.div-main-car-explore:hover {
+    background-color: rgb(59, 58, 58);
+}
+
+
+.p-explore {
+    color: rgb(250, 251, 255);
+    font-family: "Porsche Next";
+    font-size: 16px;
+    margin: 0;
+    margin-right: 6px;
+}
+
+
+
+
+
+
+.video-main-car {
+    width:100%;
+    height:100%;
+    border: 0px solid;
+
+    object-fit: cover;
+
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.discover-section {
+    width: 100%;
+    height: 643.875px;
+    border: 0px solid;
+
+    padding-bottom: 96px;
+}
+
+
+.div-discover {
+    width: 100%;
+    height: 215px;
+    border: 0px solid;
+
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+
+
+.p-discover {
+    font-family: "Porsche Next";
+    font-size: 41.5px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: black;
+
+    margin-bottom: 53px;
+}
+
+
+
+
+
+
+
+
+
+.div-discover-car {
+    width: 100%;
+    height: 289.81px;
+    border: 0px solid;
+
+    display: flex;
+    justify-content: center;
+
+    gap: 30px;
+}
+
+
+
+
+
+.discover-car-card {
+    width: 289.812px;
+    height: 289.812px;
+    border: 0px solid;
+    border-radius: 33px;
+
+    position: relative;
+    overflow: hidden;
+
+    cursor: pointer;
+
+    transform: translateY(20px);
+    transition: opacity 0.4s ease-out, transform 0.9s ease-out;
+
+    opacity: 0;
+}
+.discover-car-card::before {
+    content: "";
+
+    position: absolute;
+    z-index: -1;
+
+    inset: 0;
+
+    background-size: cover;
+    background-position: center;
+    
+    transition: transform 0.4s ease;
+}
+.discover-car-1::before {
+    background-image: url(discover-car-card-1.webp);
+}
+
+.discover-car-2::before {
+    background-image: url(discover-car-card-2.webp);
+}
+
+.discover-car-3::before {
+    background-image: url(discover-car-card-3.webp);
+}
+.discover-car-card:hover::before {
+    transform: scale(1.05);
+}
+
+.discover-car-card::after {
+    content: "";
+
+    height: 120px;
+    
+    inset: 0;
+    top: auto;
+
+    background: linear-gradient(
+        to top,
+        rgba(0,0,0,0.9),
+        rgba(0,0,0,0.6),
+        transparent
+    );
+
+    position: absolute;
+    z-index: 2;
+} 
+
+
+
+.p-discover-car-card {
+    position: absolute;
+    z-index: 3;
+
+    bottom: 22px;
+    left: 30px;
+
+
+    font-size: 21px;
+    font-weight: 300;
+    font-family: "Porsche Next";
+    color: white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.footer {
+    width: 100%;
+    height: 1049.438px;
+    border: 0px solid;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background-color: black;
+
+    padding: 60px 30px;
+    row-gap: 60px;
+}
+
+
+
+
+
+.div-scroll-up-parent {
+    width: 74.03px;
+    height: 68px;
+    border: 0px solid;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 0px 8px;
+
+    cursor: pointer;
+}
+
+
+.scroll-up {
+    width: 30px;
+    height: 30px;
+    border: 0px solid;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 6.5px 7px 6.5px 6.5px;
+
+    transition: 0.2s ease-out;
+}
+
+
+.arrow-up {
+    width: 17.5px;
+    height: 17.5px;
+    transform: rotate(-90deg);
+
+    user-select: none;
+}
+.div-scroll-up-parent:hover .scroll-up {
+    background-color: rgb(39, 38, 38);
+}
+
+
+
+.p-scroll-up {
+    font-size: 15.6px;
+    font-family: "Porsche Next";
+    color: rgb(250, 251, 255);
+
+    margin-top: 15px;
+
+    user-select: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.div-region-parent {
+    width: 100%;
+    height: 68.406px;
+    border: 0px solid;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+.p-region-language {
+    font-size: 14.5px;
+    font-family: "Porsche Next";
+    color: rgb(165, 165, 165);
+}
+
+
+
+.div-region-child {
+    width: 100%;
+    height: 32.656px;
+    border: 0px solid;
+
+    display: flex;
+    align-items: center;
+
+    margin-top: 5px;
+}
+
+
+
+
+.earth-img {
+    width: 32.656px;
+    height: 32.656px;
+    border: 0px solid;
+}
+
+
+
+.p-international {
+    font-size: 16.8px;
+    font-family: "Porsche Next";
+    color: rgb(250, 251, 255);
+
+    margin: 0;
+    margin-left: 14.5px;
+}
+
+
+.a-change {
+    font-size: 17px;
+    font-family: "Porsche Next";
+    color: rgb(250, 251, 255);
+    text-decoration: underline;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+    z-index: 1;
+
+    margin-left: 22.5px;
+}
+.a-change:hover {
+    color: rgb(250, 251, 255);
+}
+
+.a-change::before {
+    content: "";
+    
+    width: 60px;
+    height: 27px;
+    border: 0px solid;
+    border-radius: 5px;
+
+    position: absolute;
+    z-index: -1;
+
+    transition: 0.20s ease-out;
+}
+.a-change:hover::before {
+    background-color: rgb(65, 64, 64);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.div-content-parent {
+    width: 100%;
+    height: 242.719px;
+    border: 0px solid;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: space-between;
+    align-items: start;
+
+    gap: 60.565px;
+}
+
+
+
+
+
+
+
+
+
+.div-locations-contacts {
+    height: 58.758px;
+    border: 0px solid;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+
+.p-content {
+    font-size: 14.5px;
+    font-family: "Porsche Next";
+    color: rgb(165, 165, 165);
+}
+
+
+
+
+.a-locations-contacts {
+    width: fit-content; 
+
+    font-size: 17px;
+    font-family: "Porsche Next";
+    color: rgb(250, 251, 255);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    padding: 1.5px 6px;
+
+    position: relative;
+    z-index: 1;
+
+    margin-top: 2px;
+    margin-left: -6px;
+}
+
+.a-locations-contacts:hover {
+    color: rgba(250, 251, 255);
+    text-decoration: none;
+}
+
+.a-locations-contacts::before {
+    content: "";
+    
+    position: absolute;
+    inset: 0;
+    
+    border: 0px solid;
+    border-radius: 9.5px;
+    z-index: -1;
+
+    transition: 0.20s ease-out;
+}
+
+.a-locations-contacts:hover::before {
+    background-color: rgb(65, 64, 64);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.div-company-parent {
+    height: 242.719px;
+    border: 0px solid;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 12.83px;
+}
+
+
+.div-company-child-1 {
+    width: 100%;
+    height: 21.750px;
+    border: 0px solid;
+}
+
+
+
+
+
+
+.div-company-child-2 {
+    width: 100%;
+    height: 208.141px;
+    border: 0px solid;
+
+    display: flex;
+    flex-direction: column;
+    row-gap: 9.7px;
+}
+
+
+
+.a-company {
+    width: fit-content;
+    height: 40px;
+
+    font-size: 17px;
+    font-family: "Porsche Next";
+    color: rgb(250, 251, 255);
+
+    padding: 1px 5.5px;
+
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-left: -5.3px;
+}
+.a-company:hover {
+    color: rgb(250, 251, 255);
+    text-decoration: none;
+}
+
+.a-company::before {
+    content: "";
+
+    inset: 0;
+    border-radius: 8px;
+
+    position: absolute;
+    z-index: -1;
+
+    transition: 0.2s ease;
+}
+.a-company:hover::before {
+    background-color: rgb(65, 64, 64);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.div-porsche-on-the-web-parent {
+    height: 132.23px;
+    border: 0px solid;
+
+    display: flex;
+    flex-direction: column;
+    row-gap: 11.2px;
+}
+
+
+
+
+.a-porsche-on-the-web {
+    width: fit-content;
+    font-size: 17px;
+    font-family: "Porsche Next";
+    color: rgb(250, 251, 255);
+
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 1px 6px;
+
+    margin-left: -5.3px;
+}
+.a-porsche-on-the-web:hover {
+    color: rgb(250, 251, 255);
+    text-decoration: none;
+}
+
+.a-porsche-on-the-web::before {
+    content: "";
+
+    inset: 0;
+    border-radius: 8px;
+
+    position: absolute;
+    z-index: -1;
+
+    transition: 0.2s ease;
+}
+.a-porsche-on-the-web:hover::before {
+    background-color: rgb(65, 64, 64);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.div-social-media-parent {
+    width: 100%;
+    height: 49.5px;
+    border: 0px solid;
+
+    display: flex;
+
+    gap: 60px;
+}
+
+
+
+
+.div-social-media-child-1 {
+    width: 364px;
+    height: 49.5px;
+    border: 0px solid;
+
+    display: flex;
+    align-items: center;
+
+    gap: 19px;
+}
+
+
+
+
+.a-social-media-img {
+    width: 48px;
+    height: 48px;
+
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: black;
+
+    margin-left: -1px;
+}
+.a-social-media-img:hover {
+    color: black;
+    text-decoration: none;
+}
+
+.a-social-media-img::before {
+    content: "";
+
+    inset: 0;
+
+    border-radius: 50%;
+
+    position: absolute;
+    z-index: -1;
+
+    border: 1px solid;
+
+    transition: 0.2s ease;
+}
+.a-social-media-img:hover::before {
+    background-color: rgb(43, 42, 42);
+}
+
+
+
+
+
+.facebook {
+    width: 30px;
+    height: 32px;
+}
+
+
+
+.instagram {
+    width: 19px;
+    height: 19px;
+
+    filter: invert(1);
+}
+
+
+
+.pinterest {
+    width: 24px;
+    height: 24px;
+}
+
+
+
+.youtube {
+    width: 36px;
+    height: 36px;
+}
+
+
+
+.x-twitter {
+    width: 32px;
+    height: 32px;
+}
+
+
+
+.linkedin {
+    width: 32px;
+    height: 33.5px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.div-social-media-child-2 {
+    width: 866.438px;
+    height: 49.5px;
+    border: 0px solid;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0px 7px;
+
+    column-gap: 11.5px;
+}
+
+
+
+.google-play {
+    width: 105px;
+    height: 30px;
+}
+
+
+
+.app-store {
+    width: 125px;
+    height: 38px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.div-legal-parent {
+    width: 100%;
+    height: 185px;
+    border: 0px solid;
+}
+
+
+
+
+
+.div-copyright {
+    width: 100%;
+    height: 24px;
+    border: 0px solid;
+}
+
+
+.p-copyright {
+    font-size: 16.7px;
+    font-family: "Porsche Next";
+    color: rgb(165, 165, 165);
+
+    margin-top: 1px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.section-links {
+    width: 100%;
+    height: 24px;
+    border: 0px solid;
+
+    display: flex;
+
+    margin-top: 6.5px;
+}
+
+
+.a-links {
+    width: fit-content;
+    
+    font-size: 16.7px;
+    font-family: "Porsche Next";
+    color: rgb(165, 165, 165);
+    text-decoration: underline 1px solid;
+
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 14px 4px;
+
+    margin-left: -4px;
+}
+.a-links:hover {
+    color: rgb(165, 165, 165);
+}
+
+.a-links::before {
+    content: "";
+
+    inset: 0;
+
+    border-radius: 6px;
+
+    position: absolute;
+    z-index: -1;
+
+    transition: 0.2s ease-out;
+}
+.a-links:hover::before {
+    background-color: rgb(44, 44, 44);
+}
+
+
+
+
+
+
+
+
+
+
+
+.section-legal-text {
+    width: 100%;
+    height: 112px;
+    border: 0px solid;
+
+    margin-top: 15px;
+}
+
+
+
+.p-legal-text-1 {
+    font-size: 14.7px;
+    font-family: "Porsche Next";
+    color: rgb(165, 165, 165);
+    line-height: 21.5px;
+}
+
+
+
+.p-legal-text-2 {
+    font-size: 14.7px;
+    font-family: "Porsche Next";
+    color: rgb(165, 165, 165);
+
+    margin-top: 14px;
+}
+
+
+
+.a-legal-text {
+    width: fit-content;
+    color: rgb(165, 165, 165);
+    text-decoration: underline 1px solid;
+
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+    z-index: 1;
+
+    padding: 0px 5px;
+
+    margin-left: -4px;
+}
+.a-legal-text:hover {
+    color: rgb(165, 165, 165);
+}
+
+.a-legal-text::before {
+    content: "";
+
+    inset: 0;
+
+    position: absolute;
+    z-index: -1;
+
+    border-radius: 6px;
+
+    transition: 0.2s ease-out;
+}
+.a-legal-text:hover::before {
+    background-color: rgb(59, 58, 58);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.div-footer-porsche-logo {
+    width: 100%;
+    height: 42px;
+    border: 0px solid;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-top: -10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.no-scroll {
+    width: 100%;
+
+    position: fixed;
+
+    overflow-y: scroll;
+}
+
+
+
+
+
+
+
+.fade-in-is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+.is-visible {
+    opacity: 1;
+}
+
+
+
+
+.bg-black {
+    background-color: black !important;
+    transition: 1s ease-out;
+}
+
+
+.bg-white {
+    background-color: white !important;
+    transition: 1s ease-out;
+}
+
+
+
+.color-black {
+    color: black;
+    transition: 1s ease-out;
+}
+
+
+.color-white {
+    color: white;
+    transition: 1s ease-out;
+}
+
+
+.color-rgb139 {
+    color: rgb(139, 139, 139);
+    transition: 1s ease-out;
+}
+
+
